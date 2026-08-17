@@ -1,0 +1,6 @@
+{
+  "name": "Calmera Banner Generator - 300 DPI Print Ready",
+  "description": "High-fidelity recreation of the Calmera hero banner in plain black aesthetic with DM Sans typography, identical layout composition, and 300 DPI export options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
